@@ -1,0 +1,1 @@
+Welcome to the roboptim-core-plugin-ipopt wiki!
