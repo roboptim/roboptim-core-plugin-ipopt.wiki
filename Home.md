@@ -10,7 +10,7 @@ TODO
 
 ### [NLP Scaling](http://www.coin-or.org/Ipopt/documentation/node42.html)
 
-TODO
+[`nlp_scaling_max_gradient`](http://www.coin-or.org/Ipopt/documentation/node42.html#SECTION000113030000000000000): _if the maximum gradient is above this value, then gradient based scaling will be performed_. In some cases (e.g. when the maximum gradient is lower than the default value), convergence can be greatly improved by lowering this value that defaults to `100`. In some robotics-related problems, we ended up using `0.1` to force the use of gradient-based scaling, thus increasing our convergence rate. All of this depends on the scaling of your problem.
 
 ### [Restoration Phase](http://www.coin-or.org/Ipopt/documentation/node49.html)
 
@@ -23,7 +23,7 @@ Ipopt relies on linear solvers for the computation of search directions. On smal
 * [`MUMPS`](http://mumps.enseeiht.fr/): public domain solver. There should be a package for your Linux distribution, else it is bundled with Ipopt.
 * [`MA27`, `MA57`](http://www.hsl.rl.ac.uk/ipopt/): HSL solvers. Use the Academic Licence if you can for more recent versions.
 
-### Related papers
+## Related papers
 
 For a better understanding of Ipopt and its algorithms, you can refer to its [related papers](https://projects.coin-or.org/Ipopt/wiki/IpoptPapers).
 
