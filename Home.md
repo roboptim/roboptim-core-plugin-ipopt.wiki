@@ -14,13 +14,13 @@ TODO
 
 ### [Restoration Phase](http://www.coin-or.org/Ipopt/documentation/node49.html)
 
-TODO
+[`start_with_resto`](http://www.coin-or.org/Ipopt/documentation/node49.html#SECTION0001110040000000000000): this option may be worth activating if the initial point is highly infeasible.
 
 ### [Linear Solver](http://www.coin-or.org/Ipopt/documentation/node50.html)
 
 Ipopt relies on linear solvers for the computation of search directions. On small/simple problems, this should not have much of an impact, but larger problems can really benefit from efficient linear solvers. Here is a list of such solvers, ordered by observed efficiency (this is really problem-dependent):
 
-* [`mumps`](http://mumps.enseeiht.fr/): public domain solver. There should be a package for your Linux distribution, else it is bundled with Ipopt.
+* [`MUMPS`](http://mumps.enseeiht.fr/): public domain solver. There should be a package for your Linux distribution, else it is bundled with Ipopt.
 * [`MA27`, `MA57`](http://www.hsl.rl.ac.uk/ipopt/): HSL solvers. Use the Academic Licence if you can for more recent versions.
 
 ### Related papers
