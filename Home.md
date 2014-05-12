@@ -4,6 +4,14 @@ Welcome to the **roboptim-core-plugin-ipopt** Wiki.
 
 Like most NLP solvers, Ipopt is highly customizable. Even though its parameters and options are all described in the [official documentation](http://www.coin-or.org/Ipopt/documentation/node39.html), it can be quite difficult to know which parameters really matter when one is trying to optimize the resolution of an optimization problem. The official Ipopt documentation provides a quick "[Hints And Tricks](https://projects.coin-or.org/Ipopt/wiki/HintsAndTricks)" page that explains some key considerations, but this may not always be enough to achieve desired performances.
 
+Note that all the options described here should be prefixed by `ipopt.` in RobOptim, for instance:
+
+```cpp
+solver.parameters ()["ipopt.tol"].value = 1e-3;
+solver.parameters ()["ipopt.linear_solver"].value = "ma57";
+solver.parameters ()["ipopt.mu_strategy"].value = "adaptive";
+```
+
 ### [Termination](http://www.coin-or.org/Ipopt/documentation/node41.html)
 
 TODO
@@ -22,6 +30,18 @@ Ipopt relies on linear solvers for the computation of search directions. On smal
 
 * [`MUMPS`](http://mumps.enseeiht.fr/): public domain solver. There should be a package for your Linux distribution, else it is bundled with Ipopt.
 * [`MA27`, `MA57`](http://www.hsl.rl.ac.uk/ipopt/): HSL solvers. Use the Academic Licence if you can for more recent versions.
+
+### Debugging
+
+Ipopt also offers several debugging options that should be disabled in release mode:
+
+* [`check_derivatives_for_naninf`](http://www.coin-or.org/Ipopt/documentation/node43.html#SECTION000114030000000000000): check the Jacobian and Hessian matrices for `NaN`/`Inf`.
+
+* [`derivative_test`](http://www.coin-or.org/Ipopt/documentation/node53.html#SECTION0001114010000000000000): enable Ipopt's derivative checker. This is only done once before the optimization. For more extensive derivative testing, use RobOptim's finite-differences check instead.
+
+* [`print_level`](http://www.coin-or.org/Ipopt/documentation/node40.html#SECTION000111010000000000000): use Ipopt's logging feature. [`output_file`](http://www.coin-or.org/Ipopt/documentation/node40.html#SECTION000111060000000000000) should be set to save the logs to a file. The maximum value for this option is `12`, but `5` or `7` should be more than enough for most debugging tasks.
+
+* [`print_user_options`](http://www.coin-or.org/Ipopt/documentation/node40.html#SECTION000111020000000000000): print all options set by the user. This can be useful if you think that the options you're setting at not properly forwarded to Ipopt.
 
 ## Related papers
 
