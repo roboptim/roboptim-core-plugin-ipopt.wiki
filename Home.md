@@ -18,7 +18,7 @@ TODO
 
 ### [NLP Scaling](http://www.coin-or.org/Ipopt/documentation/node42.html)
 
-[`nlp_scaling_max_gradient`](http://www.coin-or.org/Ipopt/documentation/node42.html#SECTION000113030000000000000): _if the maximum gradient is above this value, then gradient based scaling will be performed_. In some cases (e.g. when the maximum gradient is lower than the default value), convergence can be greatly improved by lowering this value that defaults to `100`. In some robotics-related problems, we ended up using `0.1` to force the use of gradient-based scaling, thus increasing our convergence rate. All of this depends on the scaling of your problem.
+[`nlp_scaling_max_gradient`](http://www.coin-or.org/Ipopt/documentation/node42.html#SECTION000113030000000000000): _if the maximum gradient is above this value, then gradient based scaling will be performed_. This option is only used if `nlp_scaling_method` is set to `gradient-based`. In some cases (e.g. when the maximum gradient is lower than the default value), convergence can be greatly improved by lowering this value that defaults to `100`. In some robotics-related problems, we ended up using `0.1` to force the use of gradient-based scaling, thus increasing our convergence rate. All of this depends on the scaling of your problem.
 
 ### [Restoration Phase](http://www.coin-or.org/Ipopt/documentation/node49.html)
 
