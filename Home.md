@@ -41,7 +41,7 @@ Ipopt also offers several debugging options that should be disabled in release m
 
 * [`print_level`](http://www.coin-or.org/Ipopt/documentation/node40.html#SECTION000111010000000000000): use Ipopt's logging feature. [`output_file`](http://www.coin-or.org/Ipopt/documentation/node40.html#SECTION000111060000000000000) should be set to save the logs to a file. The maximum value for this option is `12`, but `5` or `7` should be more than enough for most debugging tasks.
 
-* [`print_user_options`](http://www.coin-or.org/Ipopt/documentation/node40.html#SECTION000111020000000000000): print all options set by the user. This can be useful if you think that the options you're setting at not properly forwarded to Ipopt.
+* [`print_user_options`](http://www.coin-or.org/Ipopt/documentation/node40.html#SECTION000111020000000000000): print all options set by the user. This can be useful if you think that the options you're setting are not properly forwarded to Ipopt.
 
 ## Related papers
 
