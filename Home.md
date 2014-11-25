@@ -43,6 +43,12 @@ Ipopt also offers several debugging options that should be disabled in release m
 
 * [`print_user_options`](http://www.coin-or.org/Ipopt/documentation/node40.html#SECTION000111020000000000000): print all options set by the user. This can be useful if you think that the options you're setting are not properly forwarded to Ipopt.
 
+## Callback
+
+RobOptim's callback functions can also be used to:
+* analyze data forwarded by Ipopt in the [`intermediate_callback`](http://www.coin-or.org/Ipopt/documentation/node23.html#SECTION00053410000000000000) function (e.g. `"ipopt.mode"`: regular or restoration),
+* decide whether to stop the optimization process based on a user-defined stop criterion. One simply needs to set `"ipopt.stop"` to `true` and the optimization will end.
+
 ## Related papers
 
 For a better understanding of Ipopt and its algorithms, you can refer to its [related papers](https://projects.coin-or.org/Ipopt/wiki/IpoptPapers).
