@@ -26,10 +26,10 @@ TODO
 
 ### [Linear Solver](http://www.coin-or.org/Ipopt/documentation/node50.html)
 
-Ipopt relies on linear solvers for the computation of search directions. On small/simple problems, this should not have much of an impact, but larger problems can really benefit from efficient linear solvers. Here is a list of such solvers, ordered by observed efficiency (this is really problem-dependent), which can be set by setting the [`linear_solver`](http://www.coin-or.org/Ipopt/documentation/node50.html#SECTION0001111010000000000000) parameter:
+Ipopt relies on linear solvers for the computation of search directions. On small/simple problems, this should not have much of an impact, but larger problems can really benefit from efficient linear solvers. Here is a list of such solvers that can be used by setting the [`linear_solver`](http://www.coin-or.org/Ipopt/documentation/node50.html#SECTION0001111010000000000000) parameter:
 
 * [`MUMPS`](http://mumps.enseeiht.fr/): public domain solver. There should be a package for your Linux distribution, else it is bundled with Ipopt.
-* [`MA27`, `MA57`](http://www.hsl.rl.ac.uk/ipopt/): HSL solvers. Use the Academic Licence if you can for more recent versions.
+* [`MA27`, `MA57`](http://www.hsl.rl.ac.uk/ipopt/): HSL solvers. Use the Academic Licence if you can for more recent versions. Prefer `MA57` to `MA27`.
 
 ### Debugging
 
