@@ -8,9 +8,11 @@ Note that all the options described here should be prefixed by `ipopt.` in RobOp
 
 ```cpp
 solver.parameters ()["ipopt.tol"].value = 1e-3;
-solver.parameters ()["ipopt.linear_solver"].value = "ma57";
-solver.parameters ()["ipopt.mu_strategy"].value = "adaptive";
+solver.parameters ()["ipopt.linear_solver"].value = std::string ("ma57");
+solver.parameters ()["ipopt.mu_strategy"].value = std::string ("adaptive");
 ```
+
+Note that `string` parameters should be explicitly initialized as `std::string` (else `const char*` will be converted to `bool`).
 
 ### [Termination](http://www.coin-or.org/Ipopt/documentation/node41.html)
 
