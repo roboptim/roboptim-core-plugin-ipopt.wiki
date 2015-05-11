@@ -24,7 +24,7 @@ TODO
 
 ### [Initialization](http://www.coin-or.org/Ipopt/documentation/node44.html)
 
-Note that Ipopt [may not start at the starting point provided](https://projects.coin-or.org/Ipopt/ticket/203). This can be controlled with the ​[bound_frac](http://www.coin-or.org/Ipopt/documentation/node44.html#SECTION000115010000000000000) and [bound_push](http://www.coin-or.org/Ipopt/documentation/node44.html#SECTION000115020000000000000) options.
+Note that Ipopt [may not start at the starting point provided](https://projects.coin-or.org/Ipopt/ticket/203) if it is too close to the bounds. This can be controlled with the ​[bound_frac](http://www.coin-or.org/Ipopt/documentation/node44.html#SECTION000115010000000000000) and [bound_push](http://www.coin-or.org/Ipopt/documentation/node44.html#SECTION000115020000000000000) options.
 
 ### [Restoration Phase](http://www.coin-or.org/Ipopt/documentation/node49.html)
 
