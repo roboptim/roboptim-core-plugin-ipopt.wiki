@@ -22,6 +22,10 @@ TODO
 
 [`nlp_scaling_max_gradient`](http://www.coin-or.org/Ipopt/documentation/node42.html#SECTION000113030000000000000): _if the maximum gradient is above this value, then gradient based scaling will be performed_. This option is only used if `nlp_scaling_method` is set to `gradient-based`. In some cases (e.g. when the maximum gradient is lower than the default value), convergence can be greatly improved by lowering this value that defaults to `100`. In some robotics-related problems, we ended up using `0.1` to force the use of gradient-based scaling, thus increasing our convergence rate. All of this depends on the scaling of your problem.
 
+### [Initialization](http://www.coin-or.org/Ipopt/documentation/node44.html)
+
+Note that Ipopt [may not start at the starting point provided](https://projects.coin-or.org/Ipopt/ticket/203). This can be controlled with the ​[bound_frac](http://www.coin-or.org/Ipopt/documentation/node44.html#SECTION000115010000000000000) and [bound_push](http://www.coin-or.org/Ipopt/documentation/node44.html#SECTION000115020000000000000) options.
+
 ### [Restoration Phase](http://www.coin-or.org/Ipopt/documentation/node49.html)
 
 [`start_with_resto`](http://www.coin-or.org/Ipopt/documentation/node49.html#SECTION0001110040000000000000): this option may be worth activating if the initial point is highly infeasible.
