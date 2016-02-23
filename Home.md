@@ -20,7 +20,7 @@ TODO
 
 ### [NLP](http://www.coin-or.org/Ipopt/documentation/node43.html)
 
-Be warned that [`bound_relax_factor`](http://www.coin-or.org/Ipopt/documentation/node43.html#SECTION000114010000000000000) changes the bounds of the problems, and only the final solution is projected back to the user bounds if [`honor_original_bounds `](http://www.coin-or.org/Ipopt/documentation/node43.html#SECTION000114020000000000000) is set to `yes` (default behavior). This implies that intermediate values operate on the relaxed problem, which may not be what you want if you rely on them in your callbacks.
+Be warned that [`bound_relax_factor`](http://www.coin-or.org/Ipopt/documentation/node43.html#SECTION000114010000000000000) changes the bounds of the problems, and only the final solution is projected back on the user bounds if [`honor_original_bounds `](http://www.coin-or.org/Ipopt/documentation/node43.html#SECTION000114020000000000000) is set to `yes` (default behavior). This implies that intermediate values operate on the relaxed problem, which may not be what you want if you rely on them in your callbacks.
 
 ### [NLP Scaling](http://www.coin-or.org/Ipopt/documentation/node42.html)
 
