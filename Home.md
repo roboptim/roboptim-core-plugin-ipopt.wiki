@@ -65,6 +65,6 @@ For a better understanding of Ipopt and its algorithms, you can refer to its [re
 
 ## API documentation
 
-[Documentation (HEAD)](http://www.roboptim.net/roboptim-core-plugin-ipopt/doxygen/HEAD/)
-
-[Documentation (v2.0)](http://www.roboptim.net/roboptim-core-plugin-ipopt/doxygen/v2.0)
+- [Documentation (HEAD)](http://www.roboptim.net/roboptim-core-plugin-ipopt/doxygen/HEAD/)
+- [Documentation (v3.2)](http://www.roboptim.net/roboptim-core-plugin-ipopt/doxygen/v3.2)
+- [Documentation (v2.0)](http://www.roboptim.net/roboptim-core-plugin-ipopt/doxygen/v2.0)
