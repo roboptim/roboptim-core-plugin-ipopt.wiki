@@ -18,6 +18,10 @@ Note that `string` parameters should be explicitly initialized as `std::string` 
 
 TODO
 
+### [NLP](http://www.coin-or.org/Ipopt/documentation/node43.html)
+
+Be warned that [`bound_relax_factor`](http://www.coin-or.org/Ipopt/documentation/node43.html#SECTION000114010000000000000) changes the bounds of the problems, and only the final solution is projected back to the user bounds if [`honor_original_bounds `](http://www.coin-or.org/Ipopt/documentation/node43.html#SECTION000114020000000000000) is set to `yes` (default behavior). This implies that intermediate values operate on the relaxed problem, which may not be what you want if you rely on it in your callbacks.
+
 ### [NLP Scaling](http://www.coin-or.org/Ipopt/documentation/node42.html)
 
 [`nlp_scaling_max_gradient`](http://www.coin-or.org/Ipopt/documentation/node42.html#SECTION000113030000000000000): _if the maximum gradient is above this value, then gradient based scaling will be performed_. This option is only used if `nlp_scaling_method` is set to `gradient-based`. In some cases (e.g. when the maximum gradient is lower than the default value), convergence can be greatly improved by lowering this value that defaults to `100`. In some robotics-related problems, we ended up using `0.1` to force the use of gradient-based scaling, thus increasing our convergence rate. All of this depends on the scaling of your problem.
