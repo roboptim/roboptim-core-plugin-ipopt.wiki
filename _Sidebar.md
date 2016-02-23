@@ -2,6 +2,7 @@
 
 - [Tuning guide for Ipopt parameters](#tuning-guide-for-ipopt-parameters)
   - [Termination](#termination)
+  - [NLP](#nlp)
   - [NLP Scaling](#nlp-scaling)
   - [Restoration Phase](#restoration-phase)
   - [Linear Solver](#linear-solver)
